@@ -1,0 +1,1 @@
+Hosting op GitHub pages: https://heinpauwelyn.github.io/ArtistBrowser/
